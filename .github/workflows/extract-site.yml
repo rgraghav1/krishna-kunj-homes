@@ -1,0 +1,35 @@
+name: Extract website ZIP
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/extract-site.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  extract-and-commit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Extract website files
+        run: |
+          unzip -oq "krishna-kunj-homes-website (3).zip" -d extracted
+          cp -R extracted/krishna-kunj-homes/. .
+          rm -rf extracted
+
+      - name: Commit website files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html images videos
+          if ! git diff --cached --quiet; then
+            git commit -m "Extract Krishna Kunj Homes website files"
+            git push
+          else
+            echo "No website file changes to commit."
+          fi
