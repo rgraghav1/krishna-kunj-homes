@@ -355,7 +355,7 @@ footer .social a{display:grid;background:#ffffff12;border-color:#ffffff22;color:
       <button class="chip" data-type="commercial" aria-pressed="false">Commercial</button>
     </div>
     <div class="grid" id="grid"></div>
-    <p class="sample-note">Listings shown are examples. Replace them with your own in the <code>PROPERTIES</code> list inside the script.</p>
+    <p class="sample-note">Photos are representative images sourced from Vrindavan-area property listings and projects; they may not show the exact unit. Confirm current availability and actual property photos with us before visiting.</p>
   </div>
 </section>
 
@@ -624,12 +624,12 @@ const SITE = {
       price is in lakh (100 = ₹1 Cr). type: plot | flat | villa | commercial
    ========================================================= */
 const PROPERTIES = [
-  {id:"KKH-101", type:"plot",  title:"Residential plot in gated colony", area:"Chhatikara Road", price:28, size:"100 sq yd (gaj)", facing:"East", badge:"New", img:"https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1200&q=85", desc:"MVDA-approved colony with boundary wall, 30 ft road, electricity and water line. 5 minutes from Prem Mandir."},
-  {id:"KKH-102", type:"flat",  title:"2 BHK flat with temple view",       area:"Raman Reti",      price:48, size:"1,050 sq ft", beds:2, facing:"North", badge:"Ready to move", img:"https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85", desc:"3rd floor, lift, power backup, covered parking. Walking distance to ISKCON Vrindavan."},
-  {id:"KKH-103", type:"villa", title:"4 BHK independent villa",           area:"Sunrakh Road",    price:135, size:"200 sq yd plot", beds:4, facing:"East", badge:"Premium", img:"https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85", desc:"Duplex with private garden, puja room, modular kitchen and two-car parking in a peaceful lane."},
-  {id:"KKH-104", type:"commercial", title:"Shop on main parikrama road",   area:"Parikrama Marg",  price:65, size:"220 sq ft", facing:"Road facing", badge:"High footfall", img:"https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1200&q=85", desc:"Ground-floor shop with shutter, ideal for prasad, puja samagri, or a cafe. Heavy pilgrim footfall all year."},
-  {id:"KKH-105", type:"flat",  title:"1 BHK flat for seniors",            area:"Bhaktivedanta Swami Marg", price:26, size:"620 sq ft", beds:1, facing:"West", img:"https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1200&q=85", desc:"Ground floor, ramp access, 24×7 security, community satsang hall. Ideal for retirement in Vrindavan."},
-  {id:"KKH-106", type:"plot",  title:"Corner plot near NH-19",            area:"Mathura–Vrindavan Road", price:72, size:"250 sq yd (gaj)", facing:"North-East corner", img:"https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=85", desc:"Two-side open corner plot on a 40 ft road. Good for a house or a small guest house."}
+  {id:"KKH-101", type:"plot",  title:"Residential plot in gated colony", area:"Chhatikara Road", price:28, size:"100 sq yd (gaj)", facing:"East", badge:"New", img:"https://dyimg2.realestateindia.com/prop_images/2646399/1115901_2.jpg", desc:"MVDA-approved colony with boundary wall, 30 ft road, electricity and water line. 5 minutes from Prem Mandir."},
+  {id:"KKH-102", type:"flat",  title:"2 BHK flat with temple view",       area:"Raman Reti",      price:48, size:"1,050 sq ft", beds:2, facing:"North", badge:"Ready to move", img:"https://housing-images.n7net.in/01c16c28/4ecc30157844010bc95a8f27a0b8e520/v0/large/2_bhk_apartment-for-sale-sunrakh_bangar-Vrindavan-others.jpg", desc:"3rd floor, lift, power backup, covered parking. Walking distance to ISKCON Vrindavan."},
+  {id:"KKH-103", type:"villa", title:"4 BHK independent villa",           area:"Sunrakh Road",    price:135, size:"200 sq yd plot", beds:4, facing:"East", badge:"Premium", img:"https://dyimg1.realestateindia.com/prop_images/4116905/1473352_6.jpg", desc:"Duplex with private garden, puja room, modular kitchen and two-car parking in a peaceful lane."},
+  {id:"KKH-104", type:"commercial", title:"Shop on main parikrama road",   area:"Parikrama Marg",  price:65, size:"220 sq ft", facing:"Road facing", badge:"High footfall", img:"https://dynamic.realestateindia.com/prop_images/2674793/1227980_7.jpg", desc:"Ground-floor shop with shutter, ideal for prasad, puja samagri, or a cafe. Heavy pilgrim footfall all year."},
+  {id:"KKH-105", type:"flat",  title:"1 BHK flat for seniors",            area:"Bhaktivedanta Swami Marg", price:26, size:"620 sq ft", beds:1, facing:"West", img:"https://dyimg1.realestateindia.com/proj_images/project3639/proj_header_image-3639.jpg", desc:"Ground floor, ramp access, 24×7 security, community satsang hall. Ideal for retirement in Vrindavan."},
+  {id:"KKH-106", type:"plot",  title:"Corner plot near NH-19",            area:"Mathura–Vrindavan Road", price:72, size:"250 sq yd (gaj)", facing:"North-East corner", img:"https://dyimg2.realestateindia.com/prop_images/2835019/1456514_4.jpg", desc:"Two-side open corner plot on a 40 ft road. Good for a house or a small guest house."}
 ];
 
 /* =========================================================
@@ -716,7 +716,7 @@ function renderGrid(){
     p.price >= lo && p.price < hi);
   $("#grid").innerHTML = list.length ? list.map(p => `
     <article class="card">
-      <div class="ph" data-file="${esc(p.img)}">${p.badge?`<span class="badge">${esc(p.badge)}</span>`:""}<img src="${esc(p.img)}" alt="${esc(p.title)}" loading="lazy" onerror="this.remove()"></div>
+      <div class="ph" data-file="${esc(p.img)}">${p.badge?`<span class="badge">${esc(p.badge)}</span>`:""}<img src="${esc(p.img)}" alt="Representative Vrindavan property photo for ${esc(p.title)}" loading="lazy" onerror="this.remove()"></div>
       <div class="card-body">
         <span class="price">${fmtPrice(p.price)}</span>
         <h3>${esc(p.title)}</h3>
