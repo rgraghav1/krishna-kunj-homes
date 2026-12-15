@@ -49,6 +49,11 @@ p{margin:0}
 :focus-visible{outline:3px solid var(--marigold);outline-offset:2px;border-radius:6px}
 .wrap{max-width:1180px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 section{padding-block:72px}
+/* Section photography */
+.section-photo{width:100%;height:clamp(150px,22vw,245px);margin:0 0 30px;overflow:hidden;border-radius:22px;background:var(--tint)}
+.section-photo img{display:block;width:100%;height:100%;object-fit:cover}
+@media(max-width:640px){.section-photo{height:155px;border-radius:15px;margin-bottom:22px}}
+
 .eyebrow{font-size:.8rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--marigold-ink)}
 .sec-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:32px}
 .sec-head p{color:var(--muted);max-width:52ch}
@@ -342,6 +347,7 @@ footer .social a{display:grid;background:#ffffff12;border-color:#ffffff22;color:
 <!-- LISTINGS -->
 <section id="properties">
   <div class="wrap">
+      <figure class="section-photo"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=80" alt="Residential property in a landscaped modern apartment community" loading="lazy"></figure>
     <div class="sec-head">
       <div><span class="eyebrow">Featured listings</span><h2>Properties available now</h2></div>
       <p>Tap any property for full details, or send its ID on WhatsApp to book a free site visit.</p>
@@ -361,6 +367,7 @@ footer .social a{display:grid;background:#ffffff12;border-color:#ffffff22;color:
 <!-- LOCALITIES -->
 <section id="areas" class="alt">
   <div class="wrap">
+      <figure class="section-photo"><img src="https://images.unsplash.com/photo-1561361513-2d000a50f0dc?auto=format&fit=crop&w=1400&q=80" alt="Vrindavan temple town architecture and streets" loading="lazy"></figure>
     <div class="sec-head"><div><span class="eyebrow">Where we work</span><h2>Popular areas of Vrindavan</h2></div><p>Tap an area to see the properties we have there.</p></div>
     <div class="loc-grid" id="locGrid"></div>
   </div>
@@ -369,6 +376,7 @@ footer .social a{display:grid;background:#ffffff12;border-color:#ffffff22;color:
 <!-- VIDEOS -->
 <section id="videos">
   <div class="wrap">
+      <figure class="section-photo"><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1400&q=80" alt="Modern home interior and property walkthrough" loading="lazy"></figure>
     <div class="sec-head"><div><span class="eyebrow">Video tours</span><h2>See the properties before you visit</h2></div><p>Watch walkthroughs filmed in Vrindavan. Like what you see? Book a visit on WhatsApp.</p></div>
     <div class="vid-grid" id="vidGrid"></div>
     <div class="vid-more">
@@ -381,6 +389,7 @@ footer .social a{display:grid;background:#ffffff12;border-color:#ffffff22;color:
 <!-- SERVICES -->
 <section id="services">
   <div class="wrap">
+      <figure class="section-photo"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=80" alt="Contemporary residential architecture" loading="lazy"></figure>
     <div class="sec-head"><div><span class="eyebrow">What we do</span><h2>Buying, selling and renting, handled end to end</h2></div></div>
     <div class="svc">
       <div><h3>Buy a property</h3><p>Shortlists to match your budget, free site visits, and help with negotiation through to registry.</p></div>
@@ -393,7 +402,8 @@ footer .social a{display:grid;background:#ffffff12;border-color:#ffffff22;color:
 
 <!-- LIST YOUR PROPERTY -->
 <section id="list-property">
-  <div class="wrap listp">
+  <div class="wrap l
+      <figure class="section-photo"><img src="https://images.unsplash.com/photo-160004 стоит?auto=format&fit=crop&w=1400&q=80" alt="Beautiful home exterior ready to be listed" loading="lazy"></figure>istp">
     <div class="listp-info">
       <span class="eyebrow">For owners</span>
       <h2>List your property with us</h2>
@@ -468,6 +478,7 @@ footer .social a{display:grid;background:#ffffff12;border-color:#ffffff22;color:
 <!-- EMI -->
 <section id="emi">
   <div class="wrap">
+      <figure class="section-photo"><img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=80" alt="Bright modern living room in a family home" loading="lazy"></figure>
     <div class="sec-head"><div><span class="eyebrow">Plan your budget</span><h2>Home loan EMI calculator</h2></div><p>An estimate only. Your bank will confirm the final rate.</p></div>
     <div class="emi">
       <div>
@@ -486,7 +497,8 @@ footer .social a{display:grid;background:#ffffff12;border-color:#ffffff22;color:
 
 <!-- CONTACT -->
 <section id="contact" class="alt">
-  <div class="wrap contact">
+  <div class="wrap c
+      <figure class="section-photo"><img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1400&q=80" alt="Welcoming residential building entrance" loading="lazy"></figure>ontact">
     <div class="c-lines">
       <span class="eyebrow">Get in touch</span>
       <h2>Book a free site visit</h2>
@@ -520,6 +532,7 @@ footer .social a{display:grid;background:#ffffff12;border-color:#ffffff22;color:
 <!-- FAQ -->
 <section id="faq">
   <div class="wrap">
+      <figure class="section-photo"><img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1400&q=80" alt="Peaceful home courtyard and greenery" loading="lazy"></figure>
     <div class="sec-head"><div><span class="eyebrow">Questions</span><h2>Frequently asked</h2></div></div>
     <details><summary>Do you charge for site visits?</summary><p>No. Site visits are free. We can pick you up from the Vrindavan bus stand or Mathura Junction on request.</p></details>
     <details><summary>Can NRIs buy property in Vrindavan?</summary><p>Yes, NRIs can buy residential and commercial property in India. Agricultural land has restrictions. We help with documentation and video calls for site visits.</p></details>
