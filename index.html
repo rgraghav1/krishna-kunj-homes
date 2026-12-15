@@ -264,8 +264,12 @@ footer .social a{display:grid;background:#ffffff12;border-color:#ffffff22;color:
 .wa-card .ph::after{display:none}
 .wa-card b{display:block}
 @media (max-width:640px){
-  .float{display:none}
-  .mbar{display:grid}
+  .float{display:grid;right:max(12px,calc(env(safe-area-inset-right,0px) + 10px));bottom:calc(env(safe-area-inset-bottom,0px) + 18px);gap:10px}
+  .wa-card{max-width:calc(100vw - 24px);font-size:.82rem;gap:8px;padding:5px 11px 5px 5px}
+  .wa-card .ph{width:36px;height:36px;flex:0 0 36px}
+  .fab{width:52px;height:52px}
+  .fab svg{width:25px;height:25px}
+  .mbar{display:none}
 }
 .mbar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:70;grid-template-columns:1fr 1fr;background:var(--surface);border-top:1px solid var(--line);gap:10px;padding:10px max(12px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(12px,env(safe-area-inset-left,0px))}
 
