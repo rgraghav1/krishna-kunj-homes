@@ -1,0 +1,34 @@
+# Krishna Kunj Homes
+
+> Krishna Kunj Homes is a real estate property enquiry and brokerage website serving Vrindavan and the Mathura area in Uttar Pradesh, India.
+
+## Official website
+- https://www.krishnakunjhomes.com/
+
+## Business
+- Business name: Krishna Kunj Homes
+- Contact person shown on the website: Mr. Paramananda Das
+- Phone / WhatsApp: +91 77108 22869
+- Email: info@krishnakunjhomes.in
+- Office address: Chhatikara Road, Vrindavan, Mathura, Uttar Pradesh 281121, India
+- Stated contact hours on the website: 9:00 AM to 8:00 PM, all days
+
+## Services
+- Property enquiries for residential plots
+- Property enquiries for flats and apartments
+- Property enquiries for villas and houses
+- Property enquiries for shops and commercial properties
+- Help arranging property site visits
+- Areas covered include Vrindavan and Mathura, including localities shown on the website
+
+## Important information
+- Property availability, prices, dimensions, approvals, ownership, title and other legal details can change and should be confirmed directly with Krishna Kunj Homes before making a decision.
+- Images on property cards may be representative images and may not depict the exact unit. Confirm actual property photographs and details before visiting.
+- This file is an informational guide for automated assistants. The website itself is the source of current listings and contact details.
+
+## Main website sections
+- Home and property search: https://www.krishnakunjhomes.com/#home
+- Available properties: https://www.krishnakunjhomes.com/#properties
+- Localities: https://www.krishnakunjhomes.com/#areas
+- About: https://www.krishnakunjhomes.com/#about
+- Contact and site visits: https://www.krishnakunjhomes.com/#contact
